@@ -160,10 +160,27 @@ La capacité du tonneau est augmenté de 27 emplacements et peut recevoir les en
 | Enchantements  | [Infinité](https://minecraft.fandom.com/fr/wiki/Enchantement#Infinit%C3%A9) |
 
 ### Capacité [CAPACITY]
-La capacité du tonneau est augmenté de 27 emplacements par niveau. La dernière ligne d'emplacements dans l'inventaire ne sera remplise que lorsque la capacité du tonneau touche à sa fin.
+La capacité du tonneau est augmenté de 27 emplacements par niveau. La dernière ligne d'emplacements dans l'inventaire ne sera remplie que lorsque la capacité du tonneau touche à sa fin.
 
 **Configuration:**
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Enchantements  | [Efficacité](https://minecraft.fandom.com/fr/wiki/Enchantement#Efficacit%C3%A9) |
+
+
+
+# Seaux Infinité
+
+Les seaux vides et d'eau peuvent être enchantés avec Infinity. Le seau vide restera vide et le seau d'eau restera plein.
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket_use.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket_use.gif)
+
+# Entennoirs Enchantés
+
+Les [entonnoirs](https://minecraft.fandom.com/fr/wiki/Entonnoir) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ehopper.gif)
