@@ -135,3 +135,35 @@ Le temps d'alimentation du four n'est pas réduit si aucun objet n'est en cuisso
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Enchantements  | [Flamme](https://minecraft.fandom.com/fr/wiki/Enchantement#Flamme) |
+
+# Tonneaux de stockage massif
+
+Les tonneaux peuvent être enchantés avec Infinity, puis successivement avec Efficiency pour ajouter plus d'espace de stockage invisible dans celui-çi. Un seul type d'objet peut être insérer dans le tonneau enchanté.
+
+Un ItemFrame placé sur la face d'ouverture du tonneau avec le type d'objet placé dans celui-çi permet de savoir la quantité stockée.
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_i.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_e.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_use_1.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_use_2.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/barrel_use_3.gif)
+
+## Propriétés
+
+### Activation [ENABLING]
+La capacité du tonneau est augmenté de 27 emplacements et peut recevoir les enchantements de capacité.
+
+**Configuration:**
+
+| Paramètre      | Valeurs par défaut                                                                                                                                                                     |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enchantements  | [Infinité](https://minecraft.fandom.com/fr/wiki/Enchantement#Infinit%C3%A9) |
+
+### Capacité [CAPACITY]
+La capacité du tonneau est augmenté de 27 emplacements par niveau. La dernière ligne d'emplacements dans l'inventaire ne sera remplise que lorsque la capacité du tonneau touche à sa fin.
+
+**Configuration:**
+
+| Paramètre      | Valeurs par défaut                                                                                                                                                                     |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enchantements  | [Efficacité](https://minecraft.fandom.com/fr/wiki/Enchantement#Efficacit%C3%A9) |
