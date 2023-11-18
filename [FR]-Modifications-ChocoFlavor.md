@@ -111,6 +111,15 @@ Un nom préfixé de deux points `:` ne peut être créé que par le joueur. Ce c
 
 Lorsqu'elle est cassée, si elle n'était pas publique ou que le propriétaire du canal privé n'était pas celui qui l'a cassé, elle perd son canal.
 
+# Artisanat Automatisé
+
+L'établi peut maintenant être couplé à un distributeur pointant vers celui-ci pour automatiser l'artisanat.
+
+Lorsque le distributeur reçoit un signal de redstone, l'inventaire de celui-ci est comparé aux recettes pour éjecter l'objet au travers de l'établi.
+Si un bloc ayant un inventaire se trouve de l'autre côté de l'établi, l'objet sera déposé à l'intérieur de celui-ci.
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dispensercraft.gif)
+
 # Double Outils
 
 Lorsqu'un joueur prend deux même outils du même matériel, il gagne des effets sur les blocs. Les deux outils sont endommagés lors de l'utilisation.
