@@ -1,6 +1,27 @@
+# Mécaniques de jeu
+
+## Reproduction animale
+
+Les animaux pouvant se reproduire vont maintenant chercher les objets au sol contenant la nourriture dont ils ont besoin pour le faire.
+
+## Arc Raccommodage et Infinité
+
+Les arcs peuvent maintenant être enchantés avec les enchantments [Raccommodage](https://fr.minecraft.wiki/w/Enchantement#Raccommodage) et [Infinité](https://fr.minecraft.wiki/w/Enchantement#Infinit%C3%A9) qui n'étaient compatibles.
+
+## Générateurs de créatures adaptatifs
+
+Les générateurs de créatures génèrent des créatures plus rapidement selon le nombre de joueurs se trouvant à proximité.
+
+La vitesse de génération des créatures est augmentée de 3^(n-1) où n équivaut aux nombres de joueurs autour du mob spawner.
+
+## Niveaux d'enchantements
+
+La limite des niveaux d'enchantements a été augmentée pour la fusion dans une enclume.  
+La restriction de coût d'enchantement a été retirée.
+
 # Alambic Enchanté
 
-Les [alambics](https://minecraft.fandom.com/fr/wiki/Alambic) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
+Les [alambics](https://fr.minecraft.wiki/w/Alambic) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
 
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/enchantbrewing.gif)
 
@@ -16,7 +37,7 @@ Chaque niveau d'enchantement est cumulé au total.
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enchantements  | [Fléau des arthropodes](https://minecraft.fandom.com/fr/wiki/Enchantement#Fl%C3%A9au_des_arthropodes), [Efficacité](https://minecraft.fandom.com/fr/wiki/Enchantement#Efficacit%C3%A9) |
+| Enchantements  | [Fléau des arthropodes](https://fr.minecraft.wiki/w/Enchantement#Fl%C3%A9au_des_arthropodes), [Efficacité](https://fr.minecraft.wiki/w/Enchantement#Efficacit%C3%A9) |
 | Multiplicateur | 2 |
 
 | Niveau | Temps d'infusion         |
@@ -33,7 +54,7 @@ Chaque niveau d'enchantement est cumulé au total.
 | 20     | 10 ticks <br> 0.5 seconde     |
 
 ### Carburant [FUEL]
-Le nombre de réactions qu'une [poudre de Blaze](https://minecraft.fandom.com/fr/wiki/Poudre_de_Blaze) peut produire est augmentée de 20% par niveau.
+Le nombre de réactions qu'une [poudre de Blaze](https://fr.minecraft.wiki/w/Poudre_de_Blaze) peut produire est augmentée de 20% par niveau.
 
 Chaque niveau d'enchantement est cumulé au total.  
 `ex.: Solidité 3 + Aura de feu 2 = 5`
@@ -42,7 +63,7 @@ Chaque niveau d'enchantement est cumulé au total.
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enchantements  | [Solidité](https://minecraft.fandom.com/fr/wiki/Enchantement#Solidit%C3%A9), [Aura de feu](https://minecraft.fandom.com/fr/wiki/Enchantement#Aura_de_feu) |
+| Enchantements  | [Solidité](https://fr.minecraft.wiki/w/Enchantement#Solidit%C3%A9), [Aura de feu](https://fr.minecraft.wiki/w/Enchantement#Aura_de_feu) |
 | Multiplicateur | 0.2 |
 
 | Niveau | Nombre de réactions    |
@@ -60,13 +81,46 @@ Chaque niveau d'enchantement est cumulé au total.
 
 
 ### Sortie [OUTPUT]
-Cette propriété empêche les [entonnoirs](https://minecraft.fandom.com/fr/wiki/Entonnoir) d'extraire les bouteilles tant qu'un ingrédient de réaction est présent dans l'alambic.
+Cette propriété empêche les [entonnoirs](https://fr.minecraft.wiki/w/Entonnoir) d'extraire les bouteilles tant qu'un ingrédient de réaction est présent dans l'alambic.
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enchantements  | [Toucher de soie](https://minecraft.fandom.com/fr/wiki/Enchantement#Toucher_de_soie) |
+| Enchantements  | [Toucher de soie](https://fr.minecraft.wiki/w/Enchantement#Toucher_de_soie) |
 
-# Fours enchantés
+# Boîte infonuagique
+
+Les [boîtes de shulker](https://fr.minecraft.wiki/w/Bo%C3%AEte_de_Shulker) peuvent maintenant accéder à un système de stockage virtuel où elles partagent le même contenu.
+
+Pour connecter une boîte au système, il suffit de la renommer et de la combiner avec un coffre de l'end dans un établi.
+
+> |     |                |
+> |---------|----------------------|
+> | <img src="https://minecraft.wiki/images/Invicon_Shulker_Box.png" width="32" height="32"> |  |
+> | <img src="https://minecraft.wiki/images/Invicon_Ender_Chest.png" width="32" height="32"> |  |
+
+Un nom préfixé de deux points `:` ne peut être créé que par le joueur. Ce canal est défini comme privé.  
+(ex. `:pickaxe`)
+
+Lorsqu'elle est cassée, si elle n'était pas publique ou que le propriétaire du canal privé n'était pas celui qui l'a cassé, elle perd son canal.
+
+# Double Outils
+
+Lorsqu'un joueur prend deux même outils du même matériel, il gagne des effets sur les blocs. Les deux outils sont endommagés lors de l'utilisation.
+
+## Hache
+Les bûches se cassent autour d'une bûche que le joueur détruit.  
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/daxe.gif)
+
+## Pioche et pelle
+Les blocs adjacents sont détruits en même temps.  
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dshovel.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dpick.gif)
+
+## Faux
+Toutes pousses à maturité dans la ligne — dans une limite de 15 blocs — que le joueur regarde sont récoltés avec un clic droit.  
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/dhoe.gif)
+
+# Four enchanté
 
 Les fours peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
 
@@ -84,7 +138,7 @@ Chaque niveau d'enchantement est cumulé au total.
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enchantements  | [Châtiment](https://minecraft.fandom.com/fr/wiki/Enchantement#Ch%C3%A2timent), [Efficacité](https://minecraft.fandom.com/fr/wiki/Enchantement#Efficacit%C3%A9) |
+| Enchantements  | [Châtiment](https://fr.minecraft.wiki/w/Enchantement#Ch%C3%A2timent), [Efficacité](https://fr.minecraft.wiki/w/Enchantement#Efficacit%C3%A9) |
 | Multiplicateur | 2 |
 
 | Niveau | Temps de cuisson         |
@@ -110,7 +164,7 @@ Chaque niveau d'enchantement est cumulé au total.
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enchantements  | [Solidité](https://minecraft.fandom.com/fr/wiki/Enchantement#Solidit%C3%A9), [Aura de feu](https://minecraft.fandom.com/fr/wiki/Enchantement#Aura_de_feu) |
+| Enchantements  | [Solidité](https://fr.minecraft.wiki/w/Enchantement#Solidit%C3%A9), [Aura de feu](https://fr.minecraft.wiki/w/Enchantement#Aura_de_feu) |
 | Multiplicateur | 0.2 |
 
 | Niveau <br> Carburant | 0 | 1 | 2 | 3 | 4 | 5 | ... | 10 | ... | 20 |
@@ -125,7 +179,7 @@ Le nombre d'objets produits par une cuisson est augmenté de façon aléatoire p
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enchantements  | [Fortune](https://minecraft.fandom.com/fr/wiki/Enchantement#Fortune) |
+| Enchantements  | [Fortune](https://fr.minecraft.wiki/w/Enchantement#Fortune) |
 
 ### Flamme éternelle [UNDYING_FUEL]
 Le temps d'alimentation du four n'est pas réduit si aucun objet n'est en cuisson.
@@ -134,7 +188,7 @@ Le temps d'alimentation du four n'est pas réduit si aucun objet n'est en cuisso
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enchantements  | [Flamme](https://minecraft.fandom.com/fr/wiki/Enchantement#Flamme) |
+| Enchantements  | [Flamme](https://fr.minecraft.wiki/w/Enchantement#Flamme) |
 
 # Tonneaux de stockage massif
 
@@ -157,7 +211,7 @@ La capacité du tonneau est augmenté de 27 emplacements et peut recevoir les en
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enchantements  | [Infinité](https://minecraft.fandom.com/fr/wiki/Enchantement#Infinit%C3%A9) |
+| Enchantements  | [Infinité](https://fr.minecraft.wiki/w/Enchantement#Infinit%C3%A9) |
 
 ### Capacité [CAPACITY]
 La capacité du tonneau est augmenté de 27 emplacements par niveau. La dernière ligne d'emplacements dans l'inventaire ne sera remplie que lorsque la capacité du tonneau touche à sa fin.
@@ -166,9 +220,16 @@ La capacité du tonneau est augmenté de 27 emplacements par niveau. La dernièr
 
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enchantements  | [Efficacité](https://minecraft.fandom.com/fr/wiki/Enchantement#Efficacit%C3%A9) |
+| Enchantements  | [Efficacité](https://fr.minecraft.wiki/w/Enchantement#Efficacit%C3%A9) |
 
+### Excédent [DISPOSE_EXCESS]
+Le dernier emplacement d'inventaire du tonneau détruit les objets y étant insérés.
 
+**Configuration:**
+
+| Paramètre      | Valeurs par défaut                                                                                                                                                                     |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enchantements  | [Flamme](https://fr.minecraft.wiki/w/Enchantement#Flamme) |
 
 # Seaux Infinité
 
@@ -181,6 +242,53 @@ Les seaux vides et d'eau peuvent être enchantés avec Infinity. Le seau vide re
 
 # Entennoirs Enchantés
 
-Les [entonnoirs](https://minecraft.fandom.com/fr/wiki/Entonnoir) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
+Les [entonnoirs](https://fr.minecraft.wiki/w/Entonnoir) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
 
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ehopper.gif)
+
+### Vitesse [SPEED]
+Le délai est réduit de 1.2 par niveau d'enchantement.  
+Le délai est de 8 ticks de base.
+
+**Configuration:**
+
+| Paramètre      | Valeurs par défaut                                                                                                                                                                     |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enchantements  | [Efficacité](https://fr.minecraft.wiki/w/Enchantement#Efficacit%C3%A9) |
+
+### Filtre [FILTER]
+L'entennoir garde un objet de chaque type au minimum dans chacun de ses emplacements d'inventaire.
+
+**Configuration:**
+
+| Paramètre      | Valeurs par défaut                                                                                                                                                                     |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enchantements  | [Toucher de soie](https://fr.minecraft.wiki/w/Enchantement#Toucher_de_soie) |
+
+### Distance [OFFSET]
+L'entennoir attrape les objets avec une distance verticale décalée de un bloc par niveau d'enchantement.
+
+**Configuration:**
+
+| Paramètre      | Valeurs par défaut                                                                                                                                                                     |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enchantements  | [Recul](https://fr.minecraft.wiki/w/Enchantement#Recul) |
+
+### Rayon [RANGE]
+L'entennoir attrape les objets sur un rayon augmenté de un bloc par niveau d'enchantement.
+
+**Configuration:**
+
+| Paramètre      | Valeurs par défaut                                                                                                                                                                     |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enchantements  | [Affilage](https://fr.minecraft.wiki/w/Enchantement#Affilage) |
+
+### Sortie [OUTPUT]
+L'entennoir transfère les enchantements dans l'emplacement d'inventaire correspondant à la puissance de courant de redstone moins 1.  
+L'entennoir ne recevant pas de courant de redstone est désactivé, l'inverse du comportement normal.
+
+**Configuration:**
+
+| Paramètre      | Valeurs par défaut                                                                                                                                                                     |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enchantements  | [Raccommodage](https://fr.minecraft.wiki/w/Enchantement#Raccommodage) |
