@@ -19,6 +19,14 @@ La vitesse de génération des créatures est augmentée de 3^(n-1) où n équiv
 La limite des niveaux d'enchantements a été augmentée pour la fusion dans une enclume.  
 La restriction de coût d'enchantement a été retirée.
 
+## Algues
+
+Les algues se cassent en groupe de façon à éviter le lag créé lors de leur destruction par un joueur.
+
+## Poissons et Chauve-souris
+
+Ces mobs ont leur intellligence artifielle réduite de façon à ne pas prendre inutilement de la ressource sur le serveur.
+
 # Alambic Enchanté
 
 Les [alambics](https://fr.minecraft.wiki/w/Alambic) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
@@ -290,8 +298,19 @@ Les seaux vides et d'eau peuvent être enchantés avec Infinité. Le seau vide r
 
 Le seau vide avec Infinité peut être combiné avec l'enchantement Efficacité pour augmenter le rayon d'action de vidage de liquide.
 
-
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket.gif)
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket_use.gif)
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket.gif)
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket_use.gif)
+
+## Coffre à liste blanche
+
+Les coffres peuvent être protégés contre l'ouverture de joueurs non-autorisés, contre la destruction et l'extraction par hoppers.
+
+Il suffit de mettre un coffre dans l'inventaire de [l'établi](https://minecraft.fandom.com/fr/wiki/%C3%89tabli) de tous les joueurs pour les ajouter.
+
+La liste blanche est retirée lorsque le coffre est détruit par un joueur autorisé.
+
+Le coffre n'est pas protégé par la destruction causée par [l'ender dragon](https://minecraft.fandom.com/fr/wiki/Ender_Dragon).
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/wchest.gif)
