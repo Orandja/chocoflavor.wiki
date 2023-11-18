@@ -231,15 +231,6 @@ Le dernier emplacement d'inventaire du tonneau détruit les objets y étant ins�
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Enchantements  | [Flamme](https://fr.minecraft.wiki/w/Enchantement#Flamme) |
 
-# Seaux Infinité
-
-Les seaux vides et d'eau peuvent être enchantés avec Infinity. Le seau vide restera vide et le seau d'eau restera plein.
-
-![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket.gif)
-![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket_use.gif)
-![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket.gif)
-![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket_use.gif)
-
 # Entennoirs Enchantés
 
 Les [entonnoirs](https://fr.minecraft.wiki/w/Entonnoir) peuvent être enchantés à l'aide de livres enchantés et d'une enclume.
@@ -292,3 +283,15 @@ L'entennoir ne recevant pas de courant de redstone est désactivé, l'inverse du
 | Paramètre      | Valeurs par défaut                                                                                                                                                                     |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Enchantements  | [Raccommodage](https://fr.minecraft.wiki/w/Enchantement#Raccommodage) |
+
+# Seaux Infinité
+
+Les seaux vides et d'eau peuvent être enchantés avec Infinité. Le seau vide restera vide et le seau d'eau restera plein.
+
+Le seau vide avec Infinité peut être combiné avec l'enchantement Efficacité pour augmenter le rayon d'action de vidage de liquide.
+
+
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/ibucket_use.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket.gif)
+![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket_use.gif)
