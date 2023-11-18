@@ -303,7 +303,7 @@ Le seau vide avec Infinité peut être combiné avec l'enchantement Efficacité 
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket.gif)
 ![](https://github.com/ShoukaSeikyo/shoukaseikyo.github.io/raw/master/images/iwbucket_use.gif)
 
-## Coffre à liste blanche
+# Coffre à liste blanche
 
 Les coffres peuvent être protégés contre l'ouverture de joueurs non-autorisés, contre la destruction et l'extraction par hoppers.
 
