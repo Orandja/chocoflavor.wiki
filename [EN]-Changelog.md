@@ -31,6 +31,7 @@
 ### Ingot Charger
 > Used to charge any kind of Charged Ingot with lightnings.  
 > You'll need to put a Lightning Rod over it to be able to use it.  
+> Ingots inside of it need to be charged by lightnings hitting the lightning rod.
 > |     |                |  |
 > |---------|----------------------|------------|
 > | <img src="https://minecraft.wiki/images/Invicon_Cobblestone.png" width="32" height="32"> | <img src="https://minecraft.wiki/images/Invicon_Block_of_Copper.png" width="32" height="32"> | <img src="https://minecraft.wiki/images/Invicon_Cobblestone.png" width="32" height="32"> |
